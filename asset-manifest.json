@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cs450-assignment4/static/css/main.4d39670d.css",
+    "main.js": "/cs450-assignment4/static/js/main.98250bc6.js",
+    "index.html": "/cs450-assignment4/index.html",
+    "main.4d39670d.css.map": "/cs450-assignment4/static/css/main.4d39670d.css.map",
+    "main.98250bc6.js.map": "/cs450-assignment4/static/js/main.98250bc6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4d39670d.css",
+    "static/js/main.98250bc6.js"
+  ]
+}
